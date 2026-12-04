@@ -20699,7 +20699,6 @@
   },
   "146": {
     "50c3f23de455f9963eff4ded5c764d9f": [
-      "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_m.ss_ios.mani",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_n.CH09ED-CH09ED_FP.mp4",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_n.CH09ED-CH09ED_MP.mp4",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_n.cg_1125.unity3d",
@@ -20893,7 +20892,6 @@
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.Character_11101.jp.bnk",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.char_avg_2d_avg1_103.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.data.arcx",
-      "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.hotfix.arch",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.icon-0.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.icon-1.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.icon-2.unity3d",
@@ -20930,9 +20928,6 @@
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.imageavg-e3.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.imageavg-e9.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.imageavg-f4.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.ios.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.lua.arcx",
-      "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.res_meta.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.ui_activity_10112.kr.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.ui_activity_10112.unity3d",
       "https://nova-static.stellasora.kr/res/ios/146/50c3f23de455f9963eff4ded5c764d9f/p_15_u.ui_avg.kr.unity3d",
@@ -30960,8 +30955,22 @@
       "https://nova-static.stellasora.kr/res/ios/161/2a77e22e26588c04f26d79f4402cce92/p_14_u.ui_activitystoryreview.unity3d",
       "https://nova-static.stellasora.kr/res/ios/161/2a77e22e26588c04f26d79f4402cce92/p_14_u.ui_dorm.kr.unity3d",
       "https://nova-static.stellasora.kr/res/ios/161/2a77e22e26588c04f26d79f4402cce92/p_14_u.ui_dorm.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/161/2a77e22e26588c04f26d79f4402cce92/ss_ios.mani",
       "https://nova-static.stellasora.kr/res/ios/161/2a77e22e26588c04f26d79f4402cce92/ss_ios_add.mani"
+    ]
+  },
+  "163": {
+    "03386a56e803bf4d9418752e2d13573e": [
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_m.ss_ios.mani",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.hotfix.arch",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.icon-d.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.ios.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.lua.arcx",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.res_meta.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.ui_dorm.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.ui_dorm.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.ui_gachaex.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/p_15_u.ui_gachaex.unity3d",
+      "https://nova-static.stellasora.kr/res/ios/163/03386a56e803bf4d9418752e2d13573e/ss_ios.mani"
     ]
   }
 }
