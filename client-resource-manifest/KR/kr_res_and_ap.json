@@ -15798,10 +15798,7 @@
       "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_17_u.ui_transitionex.unity3d",
       "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_17_u.ui_vampirebattle.kr.unity3d",
       "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_17_u.ui_vampirebattle.unity3d",
-      "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_17_u.vs_scene_01a_victory01.unity3d",
-      "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_18_m.ss_and.mani",
-      "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_18_u.data.arcx",
-      "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_18_u.hotfix.arch"
+      "https://nova-static.stellasora.kr/res/and/124/69e11c2fe7682bba5bc667d795829e0c/p_17_u.vs_scene_01a_victory01.unity3d"
     ]
   },
   "126": {
@@ -33030,8 +33027,27 @@
       "https://nova-static.stellasora.kr/res/and/164/e7375cb3f1211ec30ab7866642fd2e0e/p_17_u.ui_soldier.unity3d",
       "https://nova-static.stellasora.kr/res/and/164/e7375cb3f1211ec30ab7866642fd2e0e/p_17_u.ui_training.kr.unity3d",
       "https://nova-static.stellasora.kr/res/and/164/e7375cb3f1211ec30ab7866642fd2e0e/p_17_u.ui_training.unity3d",
-      "https://nova-static.stellasora.kr/res/and/164/e7375cb3f1211ec30ab7866642fd2e0e/ss_and.mani",
       "https://nova-static.stellasora.kr/res/and/164/e7375cb3f1211ec30ab7866642fd2e0e/ss_and_add.mani"
+    ]
+  },
+  "166": {
+    "8f88fa54767df71636ebc2aae949003c": [
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_m.ss_and.mani",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.and.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.char_16601.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.char_16601_timeline.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.data.arcx",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.hotfix.arch",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.lua.arcx",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_activitystoryreview.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_activitystoryreview.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_avg.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_avg.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_battle.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_battle.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_characterinfoex.kr.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_characterinfoex.unity3d",
+      "https://nova-static.stellasora.kr/res/and/166/8f88fa54767df71636ebc2aae949003c/ss_and.mani"
     ]
   }
 }
