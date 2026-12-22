@@ -106,11 +106,6 @@
       "files": 6
     },
     {
-      "version": 117,
-      "ap": "827b37fc018a807e315a63ef81d3f4f5",
-      "files": 3
-    },
-    {
       "version": 118,
       "ap": "269c79ff59c31d358eda7286da7033de",
       "files": 6
@@ -253,7 +248,12 @@
     {
       "version": 155,
       "ap": "50e101aede61996bad77d10c2d1bf02f",
-      "files": 1807
+      "files": 1806
+    },
+    {
+      "version": 157,
+      "ap": "5a59da529fd0cdfe80e708b5aaffef5e",
+      "files": 16
     }
   ],
   "and": [
@@ -440,7 +440,7 @@
     {
       "version": 140,
       "ap": "1fd99ac288804232e91da3145d077c60",
-      "files": 288
+      "files": 280
     },
     {
       "version": 141,
@@ -500,7 +500,12 @@
     {
       "version": 155,
       "ap": "50e101aede61996bad77d10c2d1bf02f",
-      "files": 2137
+      "files": 2136
+    },
+    {
+      "version": 157,
+      "ap": "5a59da529fd0cdfe80e708b5aaffef5e",
+      "files": 16
     }
   ],
   "ios": [
@@ -620,11 +625,6 @@
       "files": 6
     },
     {
-      "version": 116,
-      "ap": "5dab953b1d83fbea7fee53a331ccf19f",
-      "files": 1
-    },
-    {
       "version": 118,
       "ap": "269c79ff59c31d358eda7286da7033de",
       "files": 6
@@ -710,11 +710,6 @@
       "files": 745
     },
     {
-      "version": 139,
-      "ap": "e3be07ab16a5672b86e5aa41bd89a1e5",
-      "files": 3
-    },
-    {
       "version": 140,
       "ap": "1fd99ac288804232e91da3145d077c60",
       "files": 288
@@ -777,7 +772,12 @@
     {
       "version": 155,
       "ap": "50e101aede61996bad77d10c2d1bf02f",
-      "files": 2137
+      "files": 2136
+    },
+    {
+      "version": 157,
+      "ap": "5a59da529fd0cdfe80e708b5aaffef5e",
+      "files": 16
     }
   ]
 }

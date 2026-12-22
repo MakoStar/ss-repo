@@ -14761,13 +14761,6 @@
       "https://nova-static.stellasora.global/res/win/115/0d4462d060f61ee5e533ad26ee9bf88e/p_13_u.ui_activity_10108.unity3d"
     ]
   },
-  "117": {
-    "827b37fc018a807e315a63ef81d3f4f5": [
-      "https://nova-static.stellasora.global/res/win/117/827b37fc018a807e315a63ef81d3f4f5/p_15_m.ss_win.mani",
-      "https://nova-static.stellasora.global/res/win/117/827b37fc018a807e315a63ef81d3f4f5/p_15_u.hotfix.arch",
-      "https://nova-static.stellasora.global/res/win/117/827b37fc018a807e315a63ef81d3f4f5/p_15_u.lua.arcx"
-    ]
-  },
   "118": {
     "269c79ff59c31d358eda7286da7033de": [
       "https://nova-static.stellasora.global/res/win/118/269c79ff59c31d358eda7286da7033de/p_16_m.ss_win.mani",
@@ -32083,8 +32076,27 @@
       "https://nova-static.stellasora.global/res/win/155/50e101aede61996bad77d10c2d1bf02f/p_14_u.ui_training.en.unity3d",
       "https://nova-static.stellasora.global/res/win/155/50e101aede61996bad77d10c2d1bf02f/p_14_u.ui_training.unity3d",
       "https://nova-static.stellasora.global/res/win/155/50e101aede61996bad77d10c2d1bf02f/p_14_u.win.unity3d",
-      "https://nova-static.stellasora.global/res/win/155/50e101aede61996bad77d10c2d1bf02f/ss_win.mani",
       "https://nova-static.stellasora.global/res/win/155/50e101aede61996bad77d10c2d1bf02f/ss_win_add.mani"
+    ]
+  },
+  "157": {
+    "5a59da529fd0cdfe80e708b5aaffef5e": [
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_m.ss_win.mani",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.char_16601.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.char_16601_timeline.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.data.arcx",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.hotfix.arch",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.lua.arcx",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_activitystoryreview.en.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_activitystoryreview.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_avg.en.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_avg.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_battle.en.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_battle.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_characterinfoex.en.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.ui_characterinfoex.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/p_15_u.win.unity3d",
+      "https://nova-static.stellasora.global/res/win/157/5a59da529fd0cdfe80e708b5aaffef5e/ss_win.mani"
     ]
   }
 }
