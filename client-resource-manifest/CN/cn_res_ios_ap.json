@@ -14423,9 +14423,6 @@
   },
   "119": {
     "e1711f856d14aba42aa202d50efd1b9c": [
-      "https://nova-static.yostar.cn/res/ios/119/e1711f856d14aba42aa202d50efd1b9c/p_17_m.ss_ios.mani",
-      "https://nova-static.yostar.cn/res/ios/119/e1711f856d14aba42aa202d50efd1b9c/p_17_u.hotfix.arch",
-      "https://nova-static.yostar.cn/res/ios/119/e1711f856d14aba42aa202d50efd1b9c/p_17_u.ios.unity3d",
       "https://nova-static.yostar.cn/res/ios/119/e1711f856d14aba42aa202d50efd1b9c/p_17_u.npc_2d_813301.unity3d",
       "https://nova-static.yostar.cn/res/ios/119/e1711f856d14aba42aa202d50efd1b9c/p_17_u.npc_2d_813401.unity3d"
     ]
@@ -31460,8 +31457,23 @@
       "https://nova-static.yostar.cn/res/ios/155/d61f7b4b90403249d6368eca2d5db703/p_16_u.ui_sidebanner.unity3d",
       "https://nova-static.yostar.cn/res/ios/155/d61f7b4b90403249d6368eca2d5db703/p_16_u.ui_soldier.unity3d",
       "https://nova-static.yostar.cn/res/ios/155/d61f7b4b90403249d6368eca2d5db703/p_16_u.ui_training.unity3d",
-      "https://nova-static.yostar.cn/res/ios/155/d61f7b4b90403249d6368eca2d5db703/ss_ios.mani",
       "https://nova-static.yostar.cn/res/ios/155/d61f7b4b90403249d6368eca2d5db703/ss_ios_add.mani"
+    ]
+  },
+  "157": {
+    "0150861969c9466de8e8ad5d505ed233": [
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_m.ss_ios.mani",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.char_16601.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.char_16601_timeline.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.data.arcx",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.hotfix.arch",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.ios.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.lua.arcx",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.ui_activitystoryreview.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.ui_avg.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.ui_battle.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/p_17_u.ui_characterinfoex.unity3d",
+      "https://nova-static.yostar.cn/res/ios/157/0150861969c9466de8e8ad5d505ed233/ss_ios.mani"
     ]
   }
 }
