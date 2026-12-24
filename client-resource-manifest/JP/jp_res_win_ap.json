@@ -14649,12 +14649,9 @@
   },
   "122": {
     "3b8ec4d44a54180daedeac88626c123e": [
-      "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_m.ss_win.mani",
       "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.data.arcx",
-      "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.hotfix.arch",
       "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.icon-5.unity3d",
       "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.icon-b.unity3d",
-      "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.lua.arcx",
       "https://nova-static.stellasora.jp/res/win/122/3b8ec4d44a54180daedeac88626c123e/p_17_u.win.unity3d"
     ]
   },
@@ -31951,8 +31948,15 @@
       "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/p_16_u.ui_battle.unity3d",
       "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/p_16_u.ui_characterinfoex.jp.unity3d",
       "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/p_16_u.ui_characterinfoex.unity3d",
-      "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/p_16_u.win.unity3d",
-      "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/ss_win.mani"
+      "https://nova-static.stellasora.jp/res/win/159/af08f9ee1b0cd0385973bcad3f4841a4/p_16_u.win.unity3d"
+    ]
+  },
+  "160": {
+    "467aa5bd2dadb2a9d5f9addb6e2df19b": [
+      "https://nova-static.stellasora.jp/res/win/160/467aa5bd2dadb2a9d5f9addb6e2df19b/p_17_m.ss_win.mani",
+      "https://nova-static.stellasora.jp/res/win/160/467aa5bd2dadb2a9d5f9addb6e2df19b/p_17_u.hotfix.arch",
+      "https://nova-static.stellasora.jp/res/win/160/467aa5bd2dadb2a9d5f9addb6e2df19b/p_17_u.lua.arcx",
+      "https://nova-static.stellasora.jp/res/win/160/467aa5bd2dadb2a9d5f9addb6e2df19b/ss_win.mani"
     ]
   }
 }
