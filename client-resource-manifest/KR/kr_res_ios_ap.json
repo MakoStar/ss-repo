@@ -15806,9 +15806,7 @@
       "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_18_u.ui_vampirebattle.kr.unity3d",
       "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_18_u.ui_vampirebattle.unity3d",
       "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_18_u.vs_scene_01a_victory01.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_19_m.ss_ios.mani",
-      "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_19_u.data.arcx",
-      "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_19_u.hotfix.arch"
+      "https://nova-static.stellasora.kr/res/ios/124/69e11c2fe7682bba5bc667d795829e0c/p_19_u.data.arcx"
     ]
   },
   "126": {
@@ -33102,8 +33100,15 @@
       "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_battle.kr.unity3d",
       "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_battle.unity3d",
       "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_characterinfoex.kr.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_characterinfoex.unity3d",
-      "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/ss_ios.mani"
+      "https://nova-static.stellasora.kr/res/ios/166/8f88fa54767df71636ebc2aae949003c/p_18_u.ui_characterinfoex.unity3d"
+    ]
+  },
+  "167": {
+    "02e83d2c048cc65316dfe740eb792872": [
+      "https://nova-static.stellasora.kr/res/ios/167/02e83d2c048cc65316dfe740eb792872/p_19_m.ss_ios.mani",
+      "https://nova-static.stellasora.kr/res/ios/167/02e83d2c048cc65316dfe740eb792872/p_19_u.hotfix.arch",
+      "https://nova-static.stellasora.kr/res/ios/167/02e83d2c048cc65316dfe740eb792872/p_19_u.lua.arcx",
+      "https://nova-static.stellasora.kr/res/ios/167/02e83d2c048cc65316dfe740eb792872/ss_ios.mani"
     ]
   }
 }
