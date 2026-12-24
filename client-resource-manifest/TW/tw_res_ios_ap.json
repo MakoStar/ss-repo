@@ -14547,10 +14547,7 @@
   },
   "127": {
     "e18a77c1e0b973220deed3ab7349a7df": [
-      "https://nova-static.stargazer-games.com/res/ios/127/e18a77c1e0b973220deed3ab7349a7df/p_16_m.ss_ios.mani",
-      "https://nova-static.stargazer-games.com/res/ios/127/e18a77c1e0b973220deed3ab7349a7df/p_16_u.data.arcx",
-      "https://nova-static.stargazer-games.com/res/ios/127/e18a77c1e0b973220deed3ab7349a7df/p_16_u.hotfix.arch",
-      "https://nova-static.stargazer-games.com/res/ios/127/e18a77c1e0b973220deed3ab7349a7df/p_16_u.lua.arcx"
+      "https://nova-static.stargazer-games.com/res/ios/127/e18a77c1e0b973220deed3ab7349a7df/p_16_u.data.arcx"
     ]
   },
   "128": {
@@ -32715,8 +32712,15 @@
       "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_battle.tw.unity3d",
       "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_battle.unity3d",
       "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.tw.unity3d",
-      "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.unity3d",
-      "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/ss_ios.mani"
+      "https://nova-static.stargazer-games.com/res/ios/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.unity3d"
+    ]
+  },
+  "165": {
+    "da3152dd9b94ac9e0c3b2f05c44e0697": [
+      "https://nova-static.stargazer-games.com/res/ios/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_m.ss_ios.mani",
+      "https://nova-static.stargazer-games.com/res/ios/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_u.hotfix.arch",
+      "https://nova-static.stargazer-games.com/res/ios/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_u.lua.arcx",
+      "https://nova-static.stargazer-games.com/res/ios/165/da3152dd9b94ac9e0c3b2f05c44e0697/ss_ios.mani"
     ]
   }
 }

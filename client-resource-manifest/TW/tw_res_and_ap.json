@@ -14625,12 +14625,9 @@
   },
   "128": {
     "b5edf03ffd8127a9b2eb6980c32384be": [
-      "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_m.ss_and.mani",
       "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.and.unity3d",
-      "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.hotfix.arch",
       "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.icon-5.unity3d",
-      "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.icon-b.unity3d",
-      "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.lua.arcx"
+      "https://nova-static.stargazer-games.com/res/and/128/b5edf03ffd8127a9b2eb6980c32384be/p_16_u.icon-b.unity3d"
     ]
   },
   "129": {
@@ -32885,8 +32882,15 @@
       "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_battle.tw.unity3d",
       "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_battle.unity3d",
       "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.tw.unity3d",
-      "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.unity3d",
-      "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/ss_and.mani"
+      "https://nova-static.stargazer-games.com/res/and/164/804c5bc5e2191589a74941a3511b88e1/p_15_u.ui_characterinfoex.unity3d"
+    ]
+  },
+  "165": {
+    "da3152dd9b94ac9e0c3b2f05c44e0697": [
+      "https://nova-static.stargazer-games.com/res/and/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_m.ss_and.mani",
+      "https://nova-static.stargazer-games.com/res/and/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_u.hotfix.arch",
+      "https://nova-static.stargazer-games.com/res/and/165/da3152dd9b94ac9e0c3b2f05c44e0697/p_16_u.lua.arcx",
+      "https://nova-static.stargazer-games.com/res/and/165/da3152dd9b94ac9e0c3b2f05c44e0697/ss_and.mani"
     ]
   }
 }
