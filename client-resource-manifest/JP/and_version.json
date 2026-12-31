@@ -1,9 +1,9 @@
 {
     "JP": {
         "client_ver": "2.0.0",
-        "game_ver": "2.3.0",
-        "patch_num": "17",
-        "patch_ver": "160",
-        "version_str": "[c2.0.0_g2.3.0_p17]"
+        "game_ver": "2.3.1",
+        "patch_num": "18",
+        "patch_ver": "162",
+        "version_str": "[c2.0.0_g2.3.1_p18]"
     }
 }
