@@ -1,9 +1,9 @@
 {
   "meta": {
-    "RES_VER": "2612211947",
+    "RES_VER": "2612291859",
     "CLIENT_VER": "2.0.0",
     "CLIENT_VER_COMP_MODE": "TARGET",
-    "GAME_VER": "2.3.0",
+    "GAME_VER": "2.3.1",
     "CLEAR_EXPIRED_FILES": "1",
     "len": 124
   },
@@ -91,7 +91,7 @@
     "8c0b924725e5d429524c24d9bc6bcee3": "disc_4013.unity3d",
     "e0d54852086830432cd0edc8f65a5c4e": "disc_4015.unity3d",
     "cb6e6b49b9bdc9a8aa781c0636c1bfc6": "disc_4030.unity3d",
-    "a22fdc5efc40223dc17d4c4b2c0b4060": "disc_4033.unity3d",
+    "0693ef79e96b80ed651763eafeca1372": "disc_4033.unity3d",
     "ab402fcb2f2e66219ff90de10751f4be": "disc_4038.unity3d",
     "bbf1e3251fa8194bd23888725a4072ae": "disc_4039.unity3d",
     "e3f9263fd0b7a09c0d4d30d0573ce4c5": "disc_l2d_4008.unity3d",
